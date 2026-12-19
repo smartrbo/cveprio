@@ -16,7 +16,7 @@ pip install -e .
 
 ## Usage
 ```bash
-cveprio CVE-2021-44228 CVE-2023-4863 CVE-2019-0708
+![CI](https://github.com/smartrbo/cveprio/actions/workflows/ci.yml/badge.svg)
 cveprio -f cves.txt --json
 ```
 
