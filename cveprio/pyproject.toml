@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cveprio"
+version = "0.1.0"
+description = "Rank CVEs by real-world risk using CVSS, EPSS and CISA KEV."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+classifiers = ["Topic :: Security", "License :: OSI Approved :: MIT License"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+cveprio = "cveprio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
